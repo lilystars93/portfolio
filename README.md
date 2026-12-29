@@ -1,44 +1,37 @@
-# vCard - Personal portfolio
+# 个人作品集
 
-![GitHub repo size](https://img.shields.io/github/repo-size/codewithsadee/vcard-personal-portfolio)
-![GitHub stars](https://img.shields.io/github/stars/codewithsadee/vcard-personal-portfolio?style=social)
-![GitHub forks](https://img.shields.io/github/forks/codewithsadee/vcard-personal-portfolio?style=social)
-[![Twitter Follow](https://img.shields.io/twitter/follow/codewithsadee_?style=social)](https://twitter.com/intent/follow?screen_name=codewithsadee_)
-[![YouTube Video Views](https://img.shields.io/youtube/views/SoxmIlgf2zM?style=social)](https://youtu.be/SoxmIlgf2zM)
+基于开源模板 [vcard-personal-portfolio](https://github.com/codewithsadee/vcard-personal-portfolio)（MIT 协议）修改的中文个人作品集网站，托管在 GitHub Pages。
 
-vCard is a fully responsive personal portfolio website, responsive for all devices, built using HTML, CSS, and JavaScript.
+## 页面结构
 
-## Demo
+- **关于**：个人简介 + "我在做什么"
+- **简历**：教育背景、工作经历、专业技能
+- **作品**：项目卡片，支持按分类筛选（工作项目 / 个人项目 / 开源作品）
+- **联系**：联系方式
 
-![vCard Desktop Demo](./website-demo-image/desktop.png "Desktop Demo")
-![vCard Mobile Demo](./website-demo-image/mobile.png "Mobile Demo")
+## 如何修改内容
 
-## Prerequisites
+所有内容都在 `index.html` 里，直接用文本编辑器打开，搜索占位文字（如"你的名字"、"占位"）替换即可。
 
-Before you begin, ensure you have met the following requirements:
+| 想改的内容 | 在 index.html 里找 |
+|---|---|
+| 名字、职位 | `你的名字`、`你的职位 / 方向` |
+| 头像 | `assets/images/my-avatar.png`（替换同名文件） |
+| 邮箱、电话、所在地、GitHub | 搜索 `your@email.com`、`138 0000 0000`、`城市，省份` |
+| 自我介绍 | `关于我` 下的两段 `<p>` |
+| 教育背景 / 工作经历 | `教育背景`、`工作经历` 两个 `<section class="timeline">` |
+| 技能进度条 | `专业技能` 下的 `width: 80%` 等 |
+| 作品卡片 | `作品` 下的每个 `<li class="project-item">`，图片放 `assets/images/` |
+| 浏览器标签标题 | `<title>` |
 
-* [Git](https://git-scm.com/downloads "Download Git") must be installed on your operating system.
-
-## Installing vCard
-
-To install **vCard**, follow these steps:
-
-Linux and macOS:
-
-```bash
-sudo git clone https://github.com/codewithsadee/vcard-personal-portfolio.git
-```
-
-Windows:
+改完后提交并推送到 GitHub，GitHub Pages 会自动更新：
 
 ```bash
-git clone https://github.com/codewithsadee/vcard-personal-portfolio.git
+git add .
+git commit -m "update content"
+git push
 ```
 
-## Contact
+## 本地预览
 
-If you want to contact me you can reach me at [Twitter](https://www.x.com/codewithsadee_).
-
-## License
-
-MIT
+直接双击打开 `index.html` 即可预览。
